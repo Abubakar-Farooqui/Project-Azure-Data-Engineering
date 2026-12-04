@@ -20,11 +20,6 @@
 						"storeSettings": {
 							"type": "AzureBlobFSReadSettings",
 							"recursive": true,
-							"wildcardFolderPath": {
-								"value": "@pipeline().parameters.p_dir_folder_name",
-								"type": "Expression"
-							},
-							"wildcardFileName": "listOfInstalledApps.txt",
 							"deleteFilesAfterCompletion": false
 						},
 						"formatSettings": {

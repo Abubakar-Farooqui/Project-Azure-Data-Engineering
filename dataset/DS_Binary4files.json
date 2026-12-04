@@ -9,6 +9,14 @@
 			"p_container_name": {
 				"type": "String",
 				"defaultValue": "container-source"
+			},
+			"p_dir_name_source": {
+				"type": "string",
+				"defaultValue": "dir-bronze"
+			},
+			"p_fileName_source": {
+				"type": "string",
+				"defaultValue": "listOfInstalledApps.txt"
 			}
 		},
 		"annotations": [],
