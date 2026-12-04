@@ -1,0 +1,27 @@
+{
+	"name": "DS_Binary_files_Target",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADLS_SInk",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_dir_sink_bronze": {
+				"type": "String",
+				"defaultValue": "dir_sink_bronze"
+			}
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": {
+					"value": "@dataset().p_dir_sink_bronze",
+					"type": "Expression"
+				},
+				"fileSystem": "bronze"
+			}
+		}
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"name": "DS_Binary4files",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADLS_Source",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_container_name": {
+				"type": "String",
+				"defaultValue": "container-source"
+			}
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": {
+					"value": "@dataset().p_container_name",
+					"type": "Expression"
+				}
+			}
+		}
+	}
+}
